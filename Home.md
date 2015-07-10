@@ -10,3 +10,5 @@ Here is our current set of tasks:
 1. Create SW that simplifies the Starting/Stopping of the data logger
 1. Enable syncing with a paired smartphone over Bluetooth to upload data files to serious-racing.com (or elsewhere)
 * <s>Compile new builds and provide releases on a shared location for Karl and Matt to access - GitHub</s> - done 7/8/15!
+
+Hey guys!  Freematics also has a free web-based data logging service for their GPS CSV file out.  Check [here](http://freematics.com/chart/view.html).
